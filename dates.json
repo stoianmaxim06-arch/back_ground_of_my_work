@@ -1,0 +1,75 @@
+{
+    "info": [
+        {
+            "name": "Alexey",
+            "grades": {
+                "Physics": [
+                    7,
+                    9,
+                    5,
+                    6
+                ],
+                "Mathematics": [
+                    10,
+                    8,
+                    6,
+                    9,
+                    7
+                ],
+                "Literature": [
+                    8,
+                    5,
+                    7
+                ]
+            }
+        },
+        {
+            "name": "Maria",
+            "grades": {
+                "Physics": [
+                    4,
+                    6,
+                    8,
+                    10
+                ],
+                "Mathematics": [
+                    9,
+                    5,
+                    6,
+                    10,
+                    8,
+                    7
+                ],
+                "Literature": [
+                    6,
+                    9,
+                    10,
+                    8
+                ]
+            }
+        },
+        {
+            "name": "Ivan",
+            "grades": {
+                "Physics": [
+                    5,
+                    8,
+                    7
+                ],
+                "Mathematics": [
+                    6,
+                    10,
+                    9,
+                    8
+                ],
+                "Literature": [
+                    7,
+                    6,
+                    9,
+                    8,
+                    5
+                ]
+            }
+        }
+    ]
+}
